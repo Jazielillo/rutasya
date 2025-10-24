@@ -5,7 +5,7 @@ const router = Router();
 
 router.get("/", listRutas);
 router.get("/:id", getRuta);
-router.post("/", createRuta);
+router.post("/create", createRuta);
 router.put("/:id", updateRuta);
 router.delete("/:id", deleteRuta);
 
